@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Post</title>
+
+  <!-- Correct CSS path -->
+  <link rel="stylesheet" href="/styles/main.css">
+</head>
+<body>
+
+<header>
+  <a href="/new">Create New Post</a>
+
+</header>
+
+<main>
+  <form action="/new" method="POST">
+
+    <label>Title</label>
+    <input type="text" name="title" required>
+
+    <label>Content</label>
+    <textarea name="content" rows="8" required></textarea>
+
+    <button type="submit">Publish</button>
+
+  </form>
+
+  <!-- Correct navigation -->
+  <a href="/">Back to Home</a>
+</main>
+
+</body>
+</html>
